@@ -1,7 +1,7 @@
-﻿streamlit
+streamlit
 pandas
 python-dotenv
-pydantic
+pydantic>=2,<3
 langgraph
 langchain-openai
 langchain-core
