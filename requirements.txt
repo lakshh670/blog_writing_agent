@@ -7,4 +7,4 @@ langchain-openai
 langchain-core
 langchain-community
 tavily-python
-google-genai
+openai

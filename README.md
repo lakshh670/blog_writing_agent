@@ -15,7 +15,6 @@ Streamlit app for the LangGraph blog writing agent.
    ```env
    OPENAI_API_KEY=your_openai_key
    TAVILY_API_KEY=your_tavily_key
-   GOOGLE_API_KEY=your_google_key
    ```
 
 3. Start Streamlit:
